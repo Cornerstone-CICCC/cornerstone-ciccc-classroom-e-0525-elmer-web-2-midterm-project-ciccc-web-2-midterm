@@ -1,0 +1,175 @@
+body.light-mode {
+  background-color: #f9fafb;
+  color: #111;
+
+  .site-header {
+    background: rgba(243, 244, 246, 0.95);
+    backdrop-filter: blur(6px);
+  }
+
+  .nav__link {
+    color: #374151;
+
+    &:hover,
+    &.is-active {
+      color: #14b8a6;
+      background: rgba(0, 0, 0, 0.06);
+    }
+  }
+
+  .search-container {
+    background: #e5e7eb;
+    border-color: rgba(0, 0, 0, 0.08);
+
+    input {
+      color: #111;
+    }
+  }
+
+  .search-icon {
+    color: #14b8a6;
+  }
+
+  .card {
+    background: #e0e7ff;
+    color: #111;
+
+    .card__sub {
+      color: #14b8a6;
+    }
+  }
+
+
+  .hero {
+    background: #f3f4f6 center / cover no-repeat;
+
+    &::before,
+    &::after {
+      display: none;
+    }
+
+    &__title {
+      color: #0f766e;
+    }
+
+    &__meta .tag {
+      background: #d1fae5;
+      color: #065f46;
+    }
+
+    .btn--primary {
+      background: #0d9488;
+      color: white;
+    }
+
+    .btn--ghost {
+      color: #0d9488;
+      border-color: #0d9488;
+    }
+
+    &__arrow {
+      background: rgba(255, 255, 255, 0.6);
+      color: #0d9488;
+      border-color: #0d9488;
+    }
+  }
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: grid;
+  place-items: center;
+  z-index: 2000;
+  padding: 1rem;
+  backdrop-filter: blur(5px);
+  transition: opacity 0.3s ease;
+  opacity: 0;
+  pointer-events: none;
+
+  &.show {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .modal-content {
+    background: linear-gradient(135deg, #3b556e, #627d92);
+    border-radius: 12px;
+    padding: 24px;
+    max-width: 800px;
+    width: 100%;
+    color: #fff;
+    position: relative;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    transform: scale(0.95);
+    opacity: 0;
+    animation: modalFadeIn 0.4s ease forwards;
+
+    img {
+      max-width: 200px;
+      border-radius: 8px;
+    }
+
+    .modal-info {
+      flex: 1;
+      min-width: 250px;
+
+      h2 {
+        margin: 0 0 10px;
+        font-size: 1.8rem;
+      }
+
+      p {
+        margin: 0 0 10px;
+        line-height: 1.5;
+
+        strong {
+          font-weight: 600;
+        }
+      }
+    }
+  }
+
+  .modal-close {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    font-size: 1.6rem;
+    cursor: pointer;
+    color: #eee;
+
+    &:hover {
+      color: #fff;
+    }
+  }
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+
+  
+
+
+  
+
+  
+  
+  
+ 
+  
